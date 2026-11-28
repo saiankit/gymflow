@@ -1,0 +1,77 @@
+{
+  "routines": [
+    {
+      "id": 1,
+      "name": "Leg Day Warmup",
+      "type": "warmup",
+      "exercises": [
+        { "name": "Hip Circles", "reps": "10 each side", "media": null },
+        { "name": "Leg Swings", "duration": 30, "media": null, "note": "Hold a wall for balance" },
+        { "name": "Bodyweight Squats", "reps": "15 reps", "media": null },
+        { "name": "Ankle Rotations", "reps": "10 each", "media": null },
+        { "name": "Walking Lunges", "reps": "10 steps", "media": null },
+        { "name": "Glute Bridges", "duration": 45, "media": null }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Upper Body Warmup",
+      "type": "warmup",
+      "exercises": [
+        { "name": "Arm Circles", "reps": "20 forward + backward", "media": null },
+        { "name": "Shoulder Rolls", "reps": "10 each direction", "media": null },
+        { "name": "Band Pull-Aparts", "reps": "15 reps", "media": null, "note": "Keep arms straight" },
+        { "name": "Chest Stretch", "duration": 30, "media": null },
+        { "name": "Neck Side Stretch", "duration": 20, "media": null }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Full Body Warmup",
+      "type": "warmup",
+      "exercises": [
+        { "name": "Light Jog in Place", "duration": 90, "media": null },
+        { "name": "High Knees", "duration": 30, "media": null },
+        { "name": "Jumping Jacks", "duration": 30, "media": null },
+        { "name": "Inchworm", "reps": "5 reps", "media": null, "note": "Slow and controlled" },
+        { "name": "World's Greatest Stretch", "reps": "3 each side", "media": null }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Leg Day Cooldown",
+      "type": "cooldown",
+      "exercises": [
+        { "name": "Standing Quad Stretch", "duration": 45, "media": null, "note": "Each leg" },
+        { "name": "Hamstring Stretch", "duration": 45, "media": null, "note": "Don't bounce" },
+        { "name": "Calf Stretch", "duration": 30, "media": null, "note": "Each leg" },
+        { "name": "Pigeon Pose", "duration": 60, "media": null, "note": "Each side" },
+        { "name": "Child's Pose", "duration": 60, "media": null }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Upper Body Cooldown",
+      "type": "cooldown",
+      "exercises": [
+        { "name": "Cross-Body Shoulder Stretch", "duration": 30, "media": null, "note": "Each arm" },
+        { "name": "Tricep Overhead Stretch", "duration": 30, "media": null, "note": "Each arm" },
+        { "name": "Chest Opener Stretch", "duration": 45, "media": null, "note": "Breathe deeply" },
+        { "name": "Lat Stretch", "duration": 30, "media": null, "note": "Each side" },
+        { "name": "Neck Rolls", "duration": 30, "media": null }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Full Body Cooldown",
+      "type": "cooldown",
+      "exercises": [
+        { "name": "Forward Fold", "duration": 60, "media": null, "note": "Let gravity do the work" },
+        { "name": "Supine Twist", "duration": 45, "media": null, "note": "Each side" },
+        { "name": "Figure-4 Hip Stretch", "duration": 60, "media": null, "note": "Each side" },
+        { "name": "Cobra Pose", "duration": 30, "media": null },
+        { "name": "Deep Breathing", "duration": 120, "media": null, "note": "Slow exhales" }
+      ]
+    }
+  ]
+}
